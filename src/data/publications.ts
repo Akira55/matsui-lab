@@ -18,6 +18,15 @@ export type Publication = {
 export const publications: Publication[] = [
   {
     year: 2026,
+    date: "2026-12-02",
+    authors: "Murayama, T., Lim, D., Matsui, A. & Tanihara, T.",
+    title: "Stage-specific associations in conspiracy engagement: Recognition, belief, demonstrative action, and diffusion action in the United States and Japan",
+    venue: "PLOS One",
+    url: "https://doi.org/10.1371/journal.pone.0362379",
+    type: "journal",
+  },
+  {
+    year: 2026,
     date: "2026-08-18",
     authors: "Sakai, S., Kwak, H., An, J. & Matsui, A.",
     title: "Gendered cultural discourse in Japan across the prewar–postwar transition: evidence from historical word embeddings",
