@@ -19,7 +19,7 @@ export const members: Member[] = [
       ja: '松井 暉 (まつい あきら)',
     },
     role: {
-      en: 'Principal Investigator · Lecturer',
+      en: 'Principal Investigator · Associate Professor',
       ja: '主宰者・講師',
     },
     affiliation: {
