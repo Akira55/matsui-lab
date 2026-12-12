@@ -176,6 +176,12 @@ const enMap: Record<string, string> = {
     "Science of Science",
   "森北出版":
     "Morikita Publishing",
+  "人工知能学会 若手交流会：失敗談から学ぶ研究プロセス":
+    "JSAI Young Researchers' Session: Learning the Research Process from Failures",
+  "人工知能学会誌":
+    "Journal of the Japanese Society for Artificial Intelligence",
+  "松井 暉, 小井土 大, 竹村 彰浩, et al.":
+    "Akira Matsui, Dai Koido, Akihiro Takemura, et al.",
 };
 
 /** English text for `text` when one exists, otherwise `text` unchanged. */
