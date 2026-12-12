@@ -29,7 +29,7 @@ export const news: NewsItem[] = [
       ja: '神戸大学 計算社会科学研究センターに着任、松井研究室スタート',
     },
     body: {
-      en: 'Akira joined the Computational Social Science Research Center as Lecturer.',
+      en: 'Akira joined the Computational Social Science Research Center as Associate Professor.',
       ja: '松井暉が計算社会科学研究センターに講師として着任しました。',
     },
     url: 'https://www.rieb.kobe-u.ac.jp/faculty/global_finance/a_matsui.html',
